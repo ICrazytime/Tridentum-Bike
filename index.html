@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="An interactive mountain journey in eight chapters. Follow a single line from the summit to the valley floor.">
+  <link rel="icon" type="image/png" href="/mark.png">
+  <title>The Descent — An interactive mountain journey</title>
+</head>
+<body>
+  <div class="world" id="world" aria-hidden="true"><canvas id="terrain"></canvas></div>
+  <header class="masthead">
+    <a href="#beginning" class="brand"><i aria-hidden="true"></i> The Descent</a>
+    <span class="edition">An alpine traverse</span>
+    <a href="#first-descent" class="skip">Skip to chapters</a>
+  </header>
+  <main id="journey">
+    <div class="chapters"><!-- chapters --></div>
+  </main>
+  <nav class="rail" aria-label="Journey chapters"><!-- journey navigation --></nav>
+  <footer class="telemetry" aria-label="Journey progress">
+    <div class="chapter-count"><span>Chapter</span><strong id="chapter-number">00</strong><span>/ 07</span></div>
+    <div class="profile"><canvas id="profile" width="240" height="34" aria-hidden="true"></canvas><span id="percent">0%</span></div>
+    <div class="altitude"><span>Simulated elevation</span><strong id="altitude">2,480 m</strong></div>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

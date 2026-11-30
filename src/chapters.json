@@ -1,0 +1,10 @@
+[
+  {"id":"beginning","title":"The Beginning","label":"The summit","description":"One rider. One ridgeline. Eight chapters tracing a line from the summit into the valley.","side":"left","at":0,"point":0,"shot":[-1.2,100,0.62,0.05]},
+  {"id":"first-descent","title":"The First Descent","label":"The fall line","description":"The trail tips away. Weight moves back over the rear wheel, eyes move forward, and the mountain sets the pace.","side":"left","at":0.145,"point":3,"shot":[-1.5,10,0.53,0.14]},
+  {"id":"forest","title":"The Forest","label":"Under the canopy","description":"Between the trunks, the view shortens. The next opening matters more than the valley beyond it.","side":"right","at":0.282,"point":6,"shot":[2.72,11,0.58,0.19]},
+  {"id":"crossing","title":"The Crossing","label":"The suspended span","description":"The ground falls away beneath the deck. For a few metres, the whole route is a single line across empty air.","side":"left","at":0.423,"point":9,"shot":[-1.52,33,0.57,0.12]},
+  {"id":"dark","title":"Into the Dark","label":"Inside the mountain","description":"The ridge closes overhead. A strip of light traces the way through the rock, one bend at a time.","side":"right","at":0.568,"point":12,"shot":[2.95,4.6,0.23,0.45]},
+  {"id":"edge","title":"The Edge","label":"Above the valley","description":"The trail has just enough room to turn. Beyond its edge, the slopes fall into a basin that stretches to the horizon.","side":"left","at":0.709,"point":15,"shot":[-0.92,25,0.7,0.12]},
+  {"id":"final-descent","title":"The Final Descent","label":"The line behind","description":"The trees thin out. From here, the switchbacks, the gap and the ridge above resolve into one continuous line.","side":"right","at":0.853,"point":18,"shot":[1.28,66,0.82,0.02]},
+  {"id":"destination","title":"The Destination","label":"The valley floor","description":"The wheels come to rest. Look back and the mountain holds the shape of every turn you made.","side":"center","at":1,"point":21,"shot":[-1.4,39,0.45,0.05]}
+]
