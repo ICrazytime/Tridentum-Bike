@@ -1,23 +1,35 @@
 # The Descent
 
-Un viaggio interattivo in otto tappe lungo un sentiero di montagna. Lo scroll muove ciclista, telecamera e atmosfera nella stessa scena WebGL. I capitoli si possono raggiungere anche tramite l’indice fisso.
+Un viaggio interattivo in otto tappe lungo un sentiero di montagna. Lo scroll controlla ciclista e telecamera in un’unica scena Three.js. I contenuti editoriali restano navigabili anche con tastiera, movimento ridotto o senza WebGL.
 
-## Avvio
+## Avvio rapido
 
-Richiede Node.js 22.13 o successivo.
+Richiede Node.js 22.12 o successivo e npm.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-`npm test` verifica il percorso, l’estensione della traccia sotto le ruote ai capi, la cinematica inversa e le quote del terreno. `npm run build` compila TypeScript e genera il sito statico in `dist/`. `npm run preview` serve la build.
+Per l’installazione assistita su Linux, usa `./scripts/avvia.sh`. Il runner verifica le dipendenze, compila il progetto e avvia il server locale. Per arrestarlo esegui `./scripts/avvia.sh --ferma`.
 
-## Modifica del viaggio
+## Documentazione
 
-- [Capitoli](src/chapters.json) contiene titoli, descrizioni, allineamenti, posizioni di scroll e punti del percorso. I valori di `shot` esprimono azimut in radianti, distanza, fattore di elevazione e anticipo sull’asse di marcia.
-- [Percorso](src/world/route.ts), [terreno](src/world/terrain.ts) e [sentiero](src/world/trail.ts) generano rilievo, traccia, ponte, galleria e checkpoint. [Camera](src/world/camera.ts) controlla i raccordi e le tre inquadrature panoramiche.
-- [Bicicletta](src/world/bike.ts), [ciclista](src/world/rider.ts), [cinematica inversa](src/world/ik.ts) e [animazione](src/world/ride.ts) condividono i punti di contatto meccanici.
-- [Interfaccia](src/interface.ts) e [scroll](src/scroll.ts) sincronizzano contenuti e telemetria. Con movimento ridotto i capitoli scorrono in forma testuale sopra un’inquadratura ferma. I contenuti sono inclusi nell’HTML anche senza JavaScript o WebGL.
+La [documentazione del progetto](docs/project/README.md) raccoglie le guide dettagliate:
 
-[Direzione artistica e fonti](docs/superpowers/specs/2026-11-30-mountain-descent-design.md) · [Piano](docs/superpowers/plans/2026-11-30-mountain-descent.md)
+- [Installazione e setup di sviluppo su Linux e Windows](docs/project/development.md)
+- [Guida all’applicazione](docs/project/application.md)
+- [Architettura e configurazione](docs/project/architecture.md)
+
+I test automatici si eseguono con `npm test`. Per controllare TypeScript e creare la build statica:
+
+```sh
+npm run build
+npm run preview
+```
+
+## Personalizzare il viaggio
+
+[Configurazione dei capitoli](src/chapters.json) raccoglie testi, progressione e riprese. La cartella `src/world/` contiene il percorso, il terreno e la scena, oltre alla bicicletta e all’animazione procedurale del ciclista.
+
+Per le fonti di ricerca e la direzione artistica consulta [la specifica](docs/superpowers/specs/2026-11-30-mountain-descent-design.md).
